@@ -1,0 +1,16 @@
+AVALIACAO,CONJUNTO,FOLD,N_TREINO_FOLD,N_VALIDACAO_FOLD,MAE
+E4-A,8 originais sem regra,1,18038,9020,0.334589800443459
+E4-A,8 originais sem regra,2,18039,9019,0.3443840780574343
+E4-A,8 originais sem regra,3,18039,9019,0.3471560039915734
+E4-A,7 originais sem regra e SIGLA,1,18038,9020,0.4045454545454545
+E4-A,7 originais sem regra e SIGLA,2,18039,9019,0.4007096130391396
+E4-A,7 originais sem regra e SIGLA,3,18039,9019,0.4198913405033817
+E4-B,8 originais sem regra,1,16000,8000,0.225125
+E4-B,8 originais sem regra,2,16000,8000,0.224375
+E4-B,8 originais sem regra,3,16000,8000,0.225375
+E4-B,12 enriquecidos sem regra,1,16000,8000,0.217
+E4-B,12 enriquecidos sem regra,2,16000,8000,0.219375
+E4-B,12 enriquecidos sem regra,3,16000,8000,0.213
+E4-B,7 originais sem regra e SIGLA,1,16000,8000,0.281
+E4-B,7 originais sem regra e SIGLA,2,16000,8000,0.28175
+E4-B,7 originais sem regra e SIGLA,3,16000,8000,0.283875

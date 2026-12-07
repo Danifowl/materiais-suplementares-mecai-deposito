@@ -1,0 +1,61 @@
+MODELO,METODO_SELECAO,CLASSE,SUPORTE,PRECISAO,RECALL,F1_CLASSE
+Regressão Logística,Sem seleção,0,53,1.0,1.0,1.0
+Regressão Logística,Sem seleção,1,93,1.0,1.0,1.0
+Regressão Logística,Sem seleção,2,2852,1.0,1.0,1.0
+Regressão Logística,Sem seleção,3,1563,1.0,1.0,1.0
+Regressão Logística,Sem seleção,4,834,1.0,1.0,1.0
+Regressão Logística,L1,0,53,1.0,1.0,1.0
+Regressão Logística,L1,1,93,1.0,1.0,1.0
+Regressão Logística,L1,2,2852,1.0,1.0,1.0
+Regressão Logística,L1,3,1563,1.0,1.0,1.0
+Regressão Logística,L1,4,834,1.0,1.0,1.0
+Regressão Logística,Importância Random Forest,0,53,1.0,1.0,1.0
+Regressão Logística,Importância Random Forest,1,93,1.0,1.0,1.0
+Regressão Logística,Importância Random Forest,2,2852,1.0,1.0,1.0
+Regressão Logística,Importância Random Forest,3,1563,1.0,1.0,1.0
+Regressão Logística,Importância Random Forest,4,834,1.0,1.0,1.0
+Regressão Logística,GA multiobjetivo,0,53,1.0,1.0,1.0
+Regressão Logística,GA multiobjetivo,1,93,1.0,1.0,1.0
+Regressão Logística,GA multiobjetivo,2,2852,1.0,1.0,1.0
+Regressão Logística,GA multiobjetivo,3,1563,1.0,1.0,1.0
+Regressão Logística,GA multiobjetivo,4,834,1.0,1.0,1.0
+Random Forest,Sem seleção,0,53,1.0,1.0,1.0
+Random Forest,Sem seleção,1,93,1.0,1.0,1.0
+Random Forest,Sem seleção,2,2852,0.9985994397759104,1.0,0.9992992291520673
+Random Forest,Sem seleção,3,1563,1.0,1.0,1.0
+Random Forest,Sem seleção,4,834,1.0,0.9952038369304557,0.9975961538461539
+Random Forest,L1,0,53,1.0,1.0,1.0
+Random Forest,L1,1,93,1.0,1.0,1.0
+Random Forest,L1,2,2852,1.0,1.0,1.0
+Random Forest,L1,3,1563,1.0,1.0,1.0
+Random Forest,L1,4,834,1.0,1.0,1.0
+Random Forest,Importância Random Forest,0,53,1.0,1.0,1.0
+Random Forest,Importância Random Forest,1,93,1.0,1.0,1.0
+Random Forest,Importância Random Forest,2,2852,1.0,1.0,1.0
+Random Forest,Importância Random Forest,3,1563,1.0,1.0,1.0
+Random Forest,Importância Random Forest,4,834,1.0,1.0,1.0
+Random Forest,GA multiobjetivo,0,53,1.0,1.0,1.0
+Random Forest,GA multiobjetivo,1,93,1.0,1.0,1.0
+Random Forest,GA multiobjetivo,2,2852,1.0,1.0,1.0
+Random Forest,GA multiobjetivo,3,1563,1.0,1.0,1.0
+Random Forest,GA multiobjetivo,4,834,1.0,1.0,1.0
+XGBoost,Sem seleção,0,53,1.0,1.0,1.0
+XGBoost,Sem seleção,1,93,1.0,1.0,1.0
+XGBoost,Sem seleção,2,2852,1.0,1.0,1.0
+XGBoost,Sem seleção,3,1563,1.0,1.0,1.0
+XGBoost,Sem seleção,4,834,1.0,1.0,1.0
+XGBoost,L1,0,53,1.0,1.0,1.0
+XGBoost,L1,1,93,1.0,1.0,1.0
+XGBoost,L1,2,2852,1.0,1.0,1.0
+XGBoost,L1,3,1563,1.0,1.0,1.0
+XGBoost,L1,4,834,1.0,1.0,1.0
+XGBoost,Importância Random Forest,0,53,1.0,1.0,1.0
+XGBoost,Importância Random Forest,1,93,1.0,1.0,1.0
+XGBoost,Importância Random Forest,2,2852,1.0,1.0,1.0
+XGBoost,Importância Random Forest,3,1563,1.0,1.0,1.0
+XGBoost,Importância Random Forest,4,834,1.0,1.0,1.0
+XGBoost,GA multiobjetivo,0,53,1.0,1.0,1.0
+XGBoost,GA multiobjetivo,1,93,1.0,1.0,1.0
+XGBoost,GA multiobjetivo,2,2852,1.0,1.0,1.0
+XGBoost,GA multiobjetivo,3,1563,1.0,1.0,1.0
+XGBoost,GA multiobjetivo,4,834,1.0,1.0,1.0

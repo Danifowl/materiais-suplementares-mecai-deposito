@@ -1,0 +1,46 @@
+MODELO,SUBCONJUNTO,CLASSE,SUPORTE,PRECISAO,RECALL,F1
+Regressão Logística,Sem seleção (12),0,132,1,1,1
+Regressão Logística,Sem seleção (12),1,723,1,1,1
+Regressão Logística,Sem seleção (12),2,2159,1,1,1
+Regressão Logística,Sem seleção (12),3,631,1,1,1
+Regressão Logística,Sem seleção (12),4,2355,1,1,1
+Regressão Logística,Trio selecionado no E1,0,132,0.9924812030075187,1,0.9962264150943396
+Regressão Logística,Trio selecionado no E1,1,723,1,0.9986168741355463,0.9993079584775086
+Regressão Logística,Trio selecionado no E1,2,2159,1,1,1
+Regressão Logística,Trio selecionado no E1,3,631,1,1,1
+Regressão Logística,Trio selecionado no E1,4,2355,1,1,1
+Regressão Logística,GA multiobjetivo E2,0,132,1,1,1
+Regressão Logística,GA multiobjetivo E2,1,723,1,1,1
+Regressão Logística,GA multiobjetivo E2,2,2159,1,1,1
+Regressão Logística,GA multiobjetivo E2,3,631,1,1,1
+Regressão Logística,GA multiobjetivo E2,4,2355,1,1,1
+Random Forest,Sem seleção (12),0,132,1,1,1
+Random Forest,Sem seleção (12),1,723,1,1,1
+Random Forest,Sem seleção (12),2,2159,1,1,1
+Random Forest,Sem seleção (12),3,631,1,1,1
+Random Forest,Sem seleção (12),4,2355,1,1,1
+Random Forest,Trio selecionado no E1,0,132,1,1,1
+Random Forest,Trio selecionado no E1,1,723,1,1,1
+Random Forest,Trio selecionado no E1,2,2159,1,1,1
+Random Forest,Trio selecionado no E1,3,631,1,1,1
+Random Forest,Trio selecionado no E1,4,2355,1,1,1
+Random Forest,GA multiobjetivo E2,0,132,1,1,1
+Random Forest,GA multiobjetivo E2,1,723,1,1,1
+Random Forest,GA multiobjetivo E2,2,2159,1,1,1
+Random Forest,GA multiobjetivo E2,3,631,1,1,1
+Random Forest,GA multiobjetivo E2,4,2355,1,1,1
+XGBoost,Sem seleção (12),0,132,1,1,1
+XGBoost,Sem seleção (12),1,723,1,1,1
+XGBoost,Sem seleção (12),2,2159,1,1,1
+XGBoost,Sem seleção (12),3,631,1,1,1
+XGBoost,Sem seleção (12),4,2355,1,1,1
+XGBoost,Trio selecionado no E1,0,132,0.9924812030075187,1,0.9962264150943396
+XGBoost,Trio selecionado no E1,1,723,1,0.9986168741355463,0.9993079584775086
+XGBoost,Trio selecionado no E1,2,2159,1,1,1
+XGBoost,Trio selecionado no E1,3,631,1,1,1
+XGBoost,Trio selecionado no E1,4,2355,1,1,1
+XGBoost,GA multiobjetivo E2,0,132,1,1,1
+XGBoost,GA multiobjetivo E2,1,723,1,1,1
+XGBoost,GA multiobjetivo E2,2,2159,1,1,1
+XGBoost,GA multiobjetivo E2,3,631,1,1,1
+XGBoost,GA multiobjetivo E2,4,2355,1,1,1

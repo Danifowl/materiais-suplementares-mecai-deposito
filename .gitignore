@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+demonstracao_e1/notebooks/*.csv
+/dados_institucionais/
+/codigo/e?/**/*.xlsx
+/codigo/e?/**/*.csv
+/codigo/e?/**/*.json
+/codigo/e?/**/*.zip
+/codigo/e?/**/*.png

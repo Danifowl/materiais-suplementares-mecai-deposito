@@ -1,0 +1,101 @@
+MODELO,METODO_SELECAO,CLASSE_REAL,CLASSE_PREDITA,N
+Regressão Logística,Sem seleção,0,0,53
+Regressão Logística,Sem seleção,0,1,0
+Regressão Logística,Sem seleção,0,2,0
+Regressão Logística,Sem seleção,0,3,0
+Regressão Logística,Sem seleção,0,4,0
+Regressão Logística,Sem seleção,1,0,0
+Regressão Logística,Sem seleção,1,1,93
+Regressão Logística,Sem seleção,1,2,0
+Regressão Logística,Sem seleção,1,3,0
+Regressão Logística,Sem seleção,1,4,0
+Regressão Logística,Sem seleção,2,0,0
+Regressão Logística,Sem seleção,2,1,0
+Regressão Logística,Sem seleção,2,2,2852
+Regressão Logística,Sem seleção,2,3,0
+Regressão Logística,Sem seleção,2,4,0
+Regressão Logística,Sem seleção,3,0,0
+Regressão Logística,Sem seleção,3,1,0
+Regressão Logística,Sem seleção,3,2,0
+Regressão Logística,Sem seleção,3,3,1563
+Regressão Logística,Sem seleção,3,4,0
+Regressão Logística,Sem seleção,4,0,0
+Regressão Logística,Sem seleção,4,1,0
+Regressão Logística,Sem seleção,4,2,0
+Regressão Logística,Sem seleção,4,3,0
+Regressão Logística,Sem seleção,4,4,834
+Regressão Logística,L1,0,0,53
+Regressão Logística,L1,0,1,0
+Regressão Logística,L1,0,2,0
+Regressão Logística,L1,0,3,0
+Regressão Logística,L1,0,4,0
+Regressão Logística,L1,1,0,0
+Regressão Logística,L1,1,1,93
+Regressão Logística,L1,1,2,0
+Regressão Logística,L1,1,3,0
+Regressão Logística,L1,1,4,0
+Regressão Logística,L1,2,0,0
+Regressão Logística,L1,2,1,0
+Regressão Logística,L1,2,2,2852
+Regressão Logística,L1,2,3,0
+Regressão Logística,L1,2,4,0
+Regressão Logística,L1,3,0,0
+Regressão Logística,L1,3,1,0
+Regressão Logística,L1,3,2,0
+Regressão Logística,L1,3,3,1563
+Regressão Logística,L1,3,4,0
+Regressão Logística,L1,4,0,0
+Regressão Logística,L1,4,1,0
+Regressão Logística,L1,4,2,0
+Regressão Logística,L1,4,3,0
+Regressão Logística,L1,4,4,834
+Regressão Logística,Importância Random Forest,0,0,53
+Regressão Logística,Importância Random Forest,0,1,0
+Regressão Logística,Importância Random Forest,0,2,0
+Regressão Logística,Importância Random Forest,0,3,0
+Regressão Logística,Importância Random Forest,0,4,0
+Regressão Logística,Importância Random Forest,1,0,0
+Regressão Logística,Importância Random Forest,1,1,93
+Regressão Logística,Importância Random Forest,1,2,0
+Regressão Logística,Importância Random Forest,1,3,0
+Regressão Logística,Importância Random Forest,1,4,0
+Regressão Logística,Importância Random Forest,2,0,0
+Regressão Logística,Importância Random Forest,2,1,0
+Regressão Logística,Importância Random Forest,2,2,2852
+Regressão Logística,Importância Random Forest,2,3,0
+Regressão Logística,Importância Random Forest,2,4,0
+Regressão Logística,Importância Random Forest,3,0,0
+Regressão Logística,Importância Random Forest,3,1,0
+Regressão Logística,Importância Random Forest,3,2,0
+Regressão Logística,Importância Random Forest,3,3,1563
+Regressão Logística,Importância Random Forest,3,4,0
+Regressão Logística,Importância Random Forest,4,0,0
+Regressão Logística,Importância Random Forest,4,1,0
+Regressão Logística,Importância Random Forest,4,2,0
+Regressão Logística,Importância Random Forest,4,3,0
+Regressão Logística,Importância Random Forest,4,4,834
+Regressão Logística,GA multiobjetivo,0,0,53
+Regressão Logística,GA multiobjetivo,0,1,0
+Regressão Logística,GA multiobjetivo,0,2,0
+Regressão Logística,GA multiobjetivo,0,3,0
+Regressão Logística,GA multiobjetivo,0,4,0
+Regressão Logística,GA multiobjetivo,1,0,0
+Regressão Logística,GA multiobjetivo,1,1,93
+Regressão Logística,GA multiobjetivo,1,2,0
+Regressão Logística,GA multiobjetivo,1,3,0
+Regressão Logística,GA multiobjetivo,1,4,0
+Regressão Logística,GA multiobjetivo,2,0,0
+Regressão Logística,GA multiobjetivo,2,1,0
+Regressão Logística,GA multiobjetivo,2,2,2852
+Regressão Logística,GA multiobjetivo,2,3,0
+Regressão Logística,GA multiobjetivo,2,4,0
+Regressão Logística,GA multiobjetivo,3,0,0
+Regressão Logística,GA multiobjetivo,3,1,0
+Regressão Logística,GA multiobjetivo,3,2,0
+Regressão Logística,GA multiobjetivo,3,3,1563
+Regressão Logística,GA multiobjetivo,3,4,0
+Regressão Logística,GA multiobjetivo,4,0,0
+Regressão Logística,GA multiobjetivo,4,1,0
+Regressão Logística,GA multiobjetivo,4,2,0
+Regressão Logística,GA multiobjetivo,4,3,0
+Regressão Logística,GA multiobjetivo,4,4,834

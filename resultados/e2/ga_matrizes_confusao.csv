@@ -1,0 +1,226 @@
+MODELO,SUBCONJUNTO,CLASSE_REAL,CLASSE_PREVISTA,QUANTIDADE
+Regressão Logística,Sem seleção (12),0,0,132
+Regressão Logística,Sem seleção (12),0,1,0
+Regressão Logística,Sem seleção (12),0,2,0
+Regressão Logística,Sem seleção (12),0,3,0
+Regressão Logística,Sem seleção (12),0,4,0
+Regressão Logística,Sem seleção (12),1,0,0
+Regressão Logística,Sem seleção (12),1,1,723
+Regressão Logística,Sem seleção (12),1,2,0
+Regressão Logística,Sem seleção (12),1,3,0
+Regressão Logística,Sem seleção (12),1,4,0
+Regressão Logística,Sem seleção (12),2,0,0
+Regressão Logística,Sem seleção (12),2,1,0
+Regressão Logística,Sem seleção (12),2,2,2159
+Regressão Logística,Sem seleção (12),2,3,0
+Regressão Logística,Sem seleção (12),2,4,0
+Regressão Logística,Sem seleção (12),3,0,0
+Regressão Logística,Sem seleção (12),3,1,0
+Regressão Logística,Sem seleção (12),3,2,0
+Regressão Logística,Sem seleção (12),3,3,631
+Regressão Logística,Sem seleção (12),3,4,0
+Regressão Logística,Sem seleção (12),4,0,0
+Regressão Logística,Sem seleção (12),4,1,0
+Regressão Logística,Sem seleção (12),4,2,0
+Regressão Logística,Sem seleção (12),4,3,0
+Regressão Logística,Sem seleção (12),4,4,2355
+Regressão Logística,Trio selecionado no E1,0,0,132
+Regressão Logística,Trio selecionado no E1,0,1,0
+Regressão Logística,Trio selecionado no E1,0,2,0
+Regressão Logística,Trio selecionado no E1,0,3,0
+Regressão Logística,Trio selecionado no E1,0,4,0
+Regressão Logística,Trio selecionado no E1,1,0,1
+Regressão Logística,Trio selecionado no E1,1,1,722
+Regressão Logística,Trio selecionado no E1,1,2,0
+Regressão Logística,Trio selecionado no E1,1,3,0
+Regressão Logística,Trio selecionado no E1,1,4,0
+Regressão Logística,Trio selecionado no E1,2,0,0
+Regressão Logística,Trio selecionado no E1,2,1,0
+Regressão Logística,Trio selecionado no E1,2,2,2159
+Regressão Logística,Trio selecionado no E1,2,3,0
+Regressão Logística,Trio selecionado no E1,2,4,0
+Regressão Logística,Trio selecionado no E1,3,0,0
+Regressão Logística,Trio selecionado no E1,3,1,0
+Regressão Logística,Trio selecionado no E1,3,2,0
+Regressão Logística,Trio selecionado no E1,3,3,631
+Regressão Logística,Trio selecionado no E1,3,4,0
+Regressão Logística,Trio selecionado no E1,4,0,0
+Regressão Logística,Trio selecionado no E1,4,1,0
+Regressão Logística,Trio selecionado no E1,4,2,0
+Regressão Logística,Trio selecionado no E1,4,3,0
+Regressão Logística,Trio selecionado no E1,4,4,2355
+Regressão Logística,GA multiobjetivo E2,0,0,132
+Regressão Logística,GA multiobjetivo E2,0,1,0
+Regressão Logística,GA multiobjetivo E2,0,2,0
+Regressão Logística,GA multiobjetivo E2,0,3,0
+Regressão Logística,GA multiobjetivo E2,0,4,0
+Regressão Logística,GA multiobjetivo E2,1,0,0
+Regressão Logística,GA multiobjetivo E2,1,1,723
+Regressão Logística,GA multiobjetivo E2,1,2,0
+Regressão Logística,GA multiobjetivo E2,1,3,0
+Regressão Logística,GA multiobjetivo E2,1,4,0
+Regressão Logística,GA multiobjetivo E2,2,0,0
+Regressão Logística,GA multiobjetivo E2,2,1,0
+Regressão Logística,GA multiobjetivo E2,2,2,2159
+Regressão Logística,GA multiobjetivo E2,2,3,0
+Regressão Logística,GA multiobjetivo E2,2,4,0
+Regressão Logística,GA multiobjetivo E2,3,0,0
+Regressão Logística,GA multiobjetivo E2,3,1,0
+Regressão Logística,GA multiobjetivo E2,3,2,0
+Regressão Logística,GA multiobjetivo E2,3,3,631
+Regressão Logística,GA multiobjetivo E2,3,4,0
+Regressão Logística,GA multiobjetivo E2,4,0,0
+Regressão Logística,GA multiobjetivo E2,4,1,0
+Regressão Logística,GA multiobjetivo E2,4,2,0
+Regressão Logística,GA multiobjetivo E2,4,3,0
+Regressão Logística,GA multiobjetivo E2,4,4,2355
+Random Forest,Sem seleção (12),0,0,132
+Random Forest,Sem seleção (12),0,1,0
+Random Forest,Sem seleção (12),0,2,0
+Random Forest,Sem seleção (12),0,3,0
+Random Forest,Sem seleção (12),0,4,0
+Random Forest,Sem seleção (12),1,0,0
+Random Forest,Sem seleção (12),1,1,723
+Random Forest,Sem seleção (12),1,2,0
+Random Forest,Sem seleção (12),1,3,0
+Random Forest,Sem seleção (12),1,4,0
+Random Forest,Sem seleção (12),2,0,0
+Random Forest,Sem seleção (12),2,1,0
+Random Forest,Sem seleção (12),2,2,2159
+Random Forest,Sem seleção (12),2,3,0
+Random Forest,Sem seleção (12),2,4,0
+Random Forest,Sem seleção (12),3,0,0
+Random Forest,Sem seleção (12),3,1,0
+Random Forest,Sem seleção (12),3,2,0
+Random Forest,Sem seleção (12),3,3,631
+Random Forest,Sem seleção (12),3,4,0
+Random Forest,Sem seleção (12),4,0,0
+Random Forest,Sem seleção (12),4,1,0
+Random Forest,Sem seleção (12),4,2,0
+Random Forest,Sem seleção (12),4,3,0
+Random Forest,Sem seleção (12),4,4,2355
+Random Forest,Trio selecionado no E1,0,0,132
+Random Forest,Trio selecionado no E1,0,1,0
+Random Forest,Trio selecionado no E1,0,2,0
+Random Forest,Trio selecionado no E1,0,3,0
+Random Forest,Trio selecionado no E1,0,4,0
+Random Forest,Trio selecionado no E1,1,0,0
+Random Forest,Trio selecionado no E1,1,1,723
+Random Forest,Trio selecionado no E1,1,2,0
+Random Forest,Trio selecionado no E1,1,3,0
+Random Forest,Trio selecionado no E1,1,4,0
+Random Forest,Trio selecionado no E1,2,0,0
+Random Forest,Trio selecionado no E1,2,1,0
+Random Forest,Trio selecionado no E1,2,2,2159
+Random Forest,Trio selecionado no E1,2,3,0
+Random Forest,Trio selecionado no E1,2,4,0
+Random Forest,Trio selecionado no E1,3,0,0
+Random Forest,Trio selecionado no E1,3,1,0
+Random Forest,Trio selecionado no E1,3,2,0
+Random Forest,Trio selecionado no E1,3,3,631
+Random Forest,Trio selecionado no E1,3,4,0
+Random Forest,Trio selecionado no E1,4,0,0
+Random Forest,Trio selecionado no E1,4,1,0
+Random Forest,Trio selecionado no E1,4,2,0
+Random Forest,Trio selecionado no E1,4,3,0
+Random Forest,Trio selecionado no E1,4,4,2355
+Random Forest,GA multiobjetivo E2,0,0,132
+Random Forest,GA multiobjetivo E2,0,1,0
+Random Forest,GA multiobjetivo E2,0,2,0
+Random Forest,GA multiobjetivo E2,0,3,0
+Random Forest,GA multiobjetivo E2,0,4,0
+Random Forest,GA multiobjetivo E2,1,0,0
+Random Forest,GA multiobjetivo E2,1,1,723
+Random Forest,GA multiobjetivo E2,1,2,0
+Random Forest,GA multiobjetivo E2,1,3,0
+Random Forest,GA multiobjetivo E2,1,4,0
+Random Forest,GA multiobjetivo E2,2,0,0
+Random Forest,GA multiobjetivo E2,2,1,0
+Random Forest,GA multiobjetivo E2,2,2,2159
+Random Forest,GA multiobjetivo E2,2,3,0
+Random Forest,GA multiobjetivo E2,2,4,0
+Random Forest,GA multiobjetivo E2,3,0,0
+Random Forest,GA multiobjetivo E2,3,1,0
+Random Forest,GA multiobjetivo E2,3,2,0
+Random Forest,GA multiobjetivo E2,3,3,631
+Random Forest,GA multiobjetivo E2,3,4,0
+Random Forest,GA multiobjetivo E2,4,0,0
+Random Forest,GA multiobjetivo E2,4,1,0
+Random Forest,GA multiobjetivo E2,4,2,0
+Random Forest,GA multiobjetivo E2,4,3,0
+Random Forest,GA multiobjetivo E2,4,4,2355
+XGBoost,Sem seleção (12),0,0,132
+XGBoost,Sem seleção (12),0,1,0
+XGBoost,Sem seleção (12),0,2,0
+XGBoost,Sem seleção (12),0,3,0
+XGBoost,Sem seleção (12),0,4,0
+XGBoost,Sem seleção (12),1,0,0
+XGBoost,Sem seleção (12),1,1,723
+XGBoost,Sem seleção (12),1,2,0
+XGBoost,Sem seleção (12),1,3,0
+XGBoost,Sem seleção (12),1,4,0
+XGBoost,Sem seleção (12),2,0,0
+XGBoost,Sem seleção (12),2,1,0
+XGBoost,Sem seleção (12),2,2,2159
+XGBoost,Sem seleção (12),2,3,0
+XGBoost,Sem seleção (12),2,4,0
+XGBoost,Sem seleção (12),3,0,0
+XGBoost,Sem seleção (12),3,1,0
+XGBoost,Sem seleção (12),3,2,0
+XGBoost,Sem seleção (12),3,3,631
+XGBoost,Sem seleção (12),3,4,0
+XGBoost,Sem seleção (12),4,0,0
+XGBoost,Sem seleção (12),4,1,0
+XGBoost,Sem seleção (12),4,2,0
+XGBoost,Sem seleção (12),4,3,0
+XGBoost,Sem seleção (12),4,4,2355
+XGBoost,Trio selecionado no E1,0,0,132
+XGBoost,Trio selecionado no E1,0,1,0
+XGBoost,Trio selecionado no E1,0,2,0
+XGBoost,Trio selecionado no E1,0,3,0
+XGBoost,Trio selecionado no E1,0,4,0
+XGBoost,Trio selecionado no E1,1,0,1
+XGBoost,Trio selecionado no E1,1,1,722
+XGBoost,Trio selecionado no E1,1,2,0
+XGBoost,Trio selecionado no E1,1,3,0
+XGBoost,Trio selecionado no E1,1,4,0
+XGBoost,Trio selecionado no E1,2,0,0
+XGBoost,Trio selecionado no E1,2,1,0
+XGBoost,Trio selecionado no E1,2,2,2159
+XGBoost,Trio selecionado no E1,2,3,0
+XGBoost,Trio selecionado no E1,2,4,0
+XGBoost,Trio selecionado no E1,3,0,0
+XGBoost,Trio selecionado no E1,3,1,0
+XGBoost,Trio selecionado no E1,3,2,0
+XGBoost,Trio selecionado no E1,3,3,631
+XGBoost,Trio selecionado no E1,3,4,0
+XGBoost,Trio selecionado no E1,4,0,0
+XGBoost,Trio selecionado no E1,4,1,0
+XGBoost,Trio selecionado no E1,4,2,0
+XGBoost,Trio selecionado no E1,4,3,0
+XGBoost,Trio selecionado no E1,4,4,2355
+XGBoost,GA multiobjetivo E2,0,0,132
+XGBoost,GA multiobjetivo E2,0,1,0
+XGBoost,GA multiobjetivo E2,0,2,0
+XGBoost,GA multiobjetivo E2,0,3,0
+XGBoost,GA multiobjetivo E2,0,4,0
+XGBoost,GA multiobjetivo E2,1,0,0
+XGBoost,GA multiobjetivo E2,1,1,723
+XGBoost,GA multiobjetivo E2,1,2,0
+XGBoost,GA multiobjetivo E2,1,3,0
+XGBoost,GA multiobjetivo E2,1,4,0
+XGBoost,GA multiobjetivo E2,2,0,0
+XGBoost,GA multiobjetivo E2,2,1,0
+XGBoost,GA multiobjetivo E2,2,2,2159
+XGBoost,GA multiobjetivo E2,2,3,0
+XGBoost,GA multiobjetivo E2,2,4,0
+XGBoost,GA multiobjetivo E2,3,0,0
+XGBoost,GA multiobjetivo E2,3,1,0
+XGBoost,GA multiobjetivo E2,3,2,0
+XGBoost,GA multiobjetivo E2,3,3,631
+XGBoost,GA multiobjetivo E2,3,4,0
+XGBoost,GA multiobjetivo E2,4,0,0
+XGBoost,GA multiobjetivo E2,4,1,0
+XGBoost,GA multiobjetivo E2,4,2,0
+XGBoost,GA multiobjetivo E2,4,3,0
+XGBoost,GA multiobjetivo E2,4,4,2355

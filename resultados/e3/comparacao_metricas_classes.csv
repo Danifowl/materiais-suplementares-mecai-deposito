@@ -1,0 +1,31 @@
+CONJUNTO,MODELO,CLASSE,SUPORTE,PRECISAO,RECALL,F1_CLASSE
+E2_12,Regressão Logística,0,132,1,1,1
+E2_12,Regressão Logística,1,723,1,1,1
+E2_12,Regressão Logística,2,2159,1,1,1
+E2_12,Regressão Logística,3,631,1,1,1
+E2_12,Regressão Logística,4,2355,1,1,1
+E2_12,Random Forest,0,132,1,1,1
+E2_12,Random Forest,1,723,1,1,1
+E2_12,Random Forest,2,2159,1,1,1
+E2_12,Random Forest,3,631,1,1,1
+E2_12,Random Forest,4,2355,1,1,1
+E2_12,XGBoost,0,132,1,1,1
+E2_12,XGBoost,1,723,1,1,1
+E2_12,XGBoost,2,2159,1,1,1
+E2_12,XGBoost,3,631,1,1,1
+E2_12,XGBoost,4,2355,1,1,1
+E3_16,Regressão Logística,0,132,1,1,1
+E3_16,Regressão Logística,1,723,1,1,1
+E3_16,Regressão Logística,2,2159,1,1,1
+E3_16,Regressão Logística,3,631,1,1,1
+E3_16,Regressão Logística,4,2355,1,1,1
+E3_16,Random Forest,0,132,1,1,1
+E3_16,Random Forest,1,723,1,1,1
+E3_16,Random Forest,2,2159,1,1,1
+E3_16,Random Forest,3,631,1,1,1
+E3_16,Random Forest,4,2355,1,1,1
+E3_16,XGBoost,0,132,1,1,1
+E3_16,XGBoost,1,723,1,1,1
+E3_16,XGBoost,2,2159,1,1,1
+E3_16,XGBoost,3,631,1,1,1
+E3_16,XGBoost,4,2355,1,1,1

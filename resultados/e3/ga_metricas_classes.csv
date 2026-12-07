@@ -1,0 +1,76 @@
+MODELO,SUBCONJUNTO,CLASSE,SUPORTE,PRECISAO,RECALL,F1
+Regressão Logística,Sem selecao E2 (12),0,132,1,1,1
+Regressão Logística,Sem selecao E2 (12),1,723,1,1,1
+Regressão Logística,Sem selecao E2 (12),2,2159,1,1,1
+Regressão Logística,Sem selecao E2 (12),3,631,1,1,1
+Regressão Logística,Sem selecao E2 (12),4,2355,1,1,1
+Regressão Logística,Sem selecao E3 (16),0,132,1,1,1
+Regressão Logística,Sem selecao E3 (16),1,723,1,1,1
+Regressão Logística,Sem selecao E3 (16),2,2159,1,1,1
+Regressão Logística,Sem selecao E3 (16),3,631,1,1,1
+Regressão Logística,Sem selecao E3 (16),4,2355,1,1,1
+Regressão Logística,Trio E1 (3),0,132,0.9924812030075187,1,0.9962264150943396
+Regressão Logística,Trio E1 (3),1,723,1,0.9986168741355463,0.9993079584775086
+Regressão Logística,Trio E1 (3),2,2159,1,1,1
+Regressão Logística,Trio E1 (3),3,631,1,1,1
+Regressão Logística,Trio E1 (3),4,2355,1,1,1
+Regressão Logística,Quarteto E2 (4),0,132,1,1,1
+Regressão Logística,Quarteto E2 (4),1,723,1,1,1
+Regressão Logística,Quarteto E2 (4),2,2159,1,1,1
+Regressão Logística,Quarteto E2 (4),3,631,1,1,1
+Regressão Logística,Quarteto E2 (4),4,2355,1,1,1
+Regressão Logística,GA E3,0,132,1,1,1
+Regressão Logística,GA E3,1,723,1,1,1
+Regressão Logística,GA E3,2,2159,1,1,1
+Regressão Logística,GA E3,3,631,1,1,1
+Regressão Logística,GA E3,4,2355,1,1,1
+Random Forest,Sem selecao E2 (12),0,132,1,1,1
+Random Forest,Sem selecao E2 (12),1,723,1,1,1
+Random Forest,Sem selecao E2 (12),2,2159,1,1,1
+Random Forest,Sem selecao E2 (12),3,631,1,1,1
+Random Forest,Sem selecao E2 (12),4,2355,1,1,1
+Random Forest,Sem selecao E3 (16),0,132,1,1,1
+Random Forest,Sem selecao E3 (16),1,723,1,1,1
+Random Forest,Sem selecao E3 (16),2,2159,1,1,1
+Random Forest,Sem selecao E3 (16),3,631,1,1,1
+Random Forest,Sem selecao E3 (16),4,2355,1,1,1
+Random Forest,Trio E1 (3),0,132,1,1,1
+Random Forest,Trio E1 (3),1,723,1,1,1
+Random Forest,Trio E1 (3),2,2159,1,1,1
+Random Forest,Trio E1 (3),3,631,1,1,1
+Random Forest,Trio E1 (3),4,2355,1,1,1
+Random Forest,Quarteto E2 (4),0,132,1,1,1
+Random Forest,Quarteto E2 (4),1,723,1,1,1
+Random Forest,Quarteto E2 (4),2,2159,1,1,1
+Random Forest,Quarteto E2 (4),3,631,1,1,1
+Random Forest,Quarteto E2 (4),4,2355,1,1,1
+Random Forest,GA E3,0,132,1,1,1
+Random Forest,GA E3,1,723,1,1,1
+Random Forest,GA E3,2,2159,1,1,1
+Random Forest,GA E3,3,631,1,1,1
+Random Forest,GA E3,4,2355,1,1,1
+XGBoost,Sem selecao E2 (12),0,132,1,1,1
+XGBoost,Sem selecao E2 (12),1,723,1,1,1
+XGBoost,Sem selecao E2 (12),2,2159,1,1,1
+XGBoost,Sem selecao E2 (12),3,631,1,1,1
+XGBoost,Sem selecao E2 (12),4,2355,1,1,1
+XGBoost,Sem selecao E3 (16),0,132,1,1,1
+XGBoost,Sem selecao E3 (16),1,723,1,1,1
+XGBoost,Sem selecao E3 (16),2,2159,1,1,1
+XGBoost,Sem selecao E3 (16),3,631,1,1,1
+XGBoost,Sem selecao E3 (16),4,2355,1,1,1
+XGBoost,Trio E1 (3),0,132,0.9924812030075187,1,0.9962264150943396
+XGBoost,Trio E1 (3),1,723,1,0.9986168741355463,0.9993079584775086
+XGBoost,Trio E1 (3),2,2159,1,1,1
+XGBoost,Trio E1 (3),3,631,1,1,1
+XGBoost,Trio E1 (3),4,2355,1,1,1
+XGBoost,Quarteto E2 (4),0,132,1,1,1
+XGBoost,Quarteto E2 (4),1,723,1,1,1
+XGBoost,Quarteto E2 (4),2,2159,1,1,1
+XGBoost,Quarteto E2 (4),3,631,1,1,1
+XGBoost,Quarteto E2 (4),4,2355,1,1,1
+XGBoost,GA E3,0,132,1,1,1
+XGBoost,GA E3,1,723,1,1,1
+XGBoost,GA E3,2,2159,1,1,1
+XGBoost,GA E3,3,631,1,1,1
+XGBoost,GA E3,4,2355,1,1,1

@@ -1,0 +1,13 @@
+METODO_SELECAO,ATRIBUTO,USADO_DIRETAMENTE_NA_ROTULAGEM
+L1,CADASTRO_CTM,True
+L1,CRITICIDADE,True
+L1,PLANEJADA,True
+L1,EXECUTOU_SMF,True
+Importância Random Forest,CRITICIDADE,True
+Importância Random Forest,BIBLIOTECA,False
+Importância Random Forest,EXECUTOU_SMF,True
+Importância Random Forest,QTDA_STEPS,False
+Importância Random Forest,PLANEJADA,True
+GA multiobjetivo,EXECUTOU_SMF,True
+GA multiobjetivo,CRITICIDADE,True
+GA multiobjetivo,PLANEJADA,True

@@ -1,0 +1,651 @@
+AVALIACAO,SUBCONJUNTO,MODELO,TESTE,REAL,PREVISTA,N
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,0,0,757
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,0,1,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,0,2,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,0,3,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,0,4,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,1,0,1365
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,1,1,2265
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,1,2,93
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,1,3,37
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,1,4,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,2,0,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,2,1,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,2,2,7
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,2,3,9412
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,2,4,1330
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,3,0,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,3,1,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,3,2,1
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,3,3,2976
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,3,4,90
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,4,0,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,4,1,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,4,2,0
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,4,3,703
+E4-A,GA E4-A,Regressão Logística,E2_completo_30000,4,4,10964
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,0,0,132
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,0,1,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,0,2,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,0,3,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,0,4,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,1,0,252
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,1,1,441
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,1,2,18
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,1,3,12
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,1,4,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,2,0,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,2,1,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,2,2,2
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,2,3,1896
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,2,4,261
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,3,0,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,3,1,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,3,2,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,3,3,613
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,3,4,18
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,4,0,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,4,1,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,4,2,0
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,4,3,138
+E4-A,GA E4-A,Regressão Logística,E2_reservado_6000,4,4,2217
+E4-A,GA E4-A,Random Forest,E2_completo_30000,0,0,757
+E4-A,GA E4-A,Random Forest,E2_completo_30000,0,1,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,0,2,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,0,3,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,0,4,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,1,0,1063
+E4-A,GA E4-A,Random Forest,E2_completo_30000,1,1,2219
+E4-A,GA E4-A,Random Forest,E2_completo_30000,1,2,350
+E4-A,GA E4-A,Random Forest,E2_completo_30000,1,3,128
+E4-A,GA E4-A,Random Forest,E2_completo_30000,1,4,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,2,0,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,2,1,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,2,2,8319
+E4-A,GA E4-A,Random Forest,E2_completo_30000,2,3,1559
+E4-A,GA E4-A,Random Forest,E2_completo_30000,2,4,871
+E4-A,GA E4-A,Random Forest,E2_completo_30000,3,0,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,3,1,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,3,2,1850
+E4-A,GA E4-A,Random Forest,E2_completo_30000,3,3,1197
+E4-A,GA E4-A,Random Forest,E2_completo_30000,3,4,20
+E4-A,GA E4-A,Random Forest,E2_completo_30000,4,0,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,4,1,0
+E4-A,GA E4-A,Random Forest,E2_completo_30000,4,2,664
+E4-A,GA E4-A,Random Forest,E2_completo_30000,4,3,56
+E4-A,GA E4-A,Random Forest,E2_completo_30000,4,4,10947
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,0,0,132
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,0,1,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,0,2,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,0,3,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,0,4,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,1,0,199
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,1,1,427
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,1,2,65
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,1,3,32
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,1,4,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,2,0,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,2,1,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,2,2,1690
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,2,3,300
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,2,4,169
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,3,0,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,3,1,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,3,2,388
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,3,3,239
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,3,4,4
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,4,0,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,4,1,0
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,4,2,129
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,4,3,12
+E4-A,GA E4-A,Random Forest,E2_reservado_6000,4,4,2214
+E4-A,GA E4-A,XGBoost,E2_completo_30000,0,0,757
+E4-A,GA E4-A,XGBoost,E2_completo_30000,0,1,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,0,2,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,0,3,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,0,4,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,1,0,1063
+E4-A,GA E4-A,XGBoost,E2_completo_30000,1,1,2191
+E4-A,GA E4-A,XGBoost,E2_completo_30000,1,2,325
+E4-A,GA E4-A,XGBoost,E2_completo_30000,1,3,181
+E4-A,GA E4-A,XGBoost,E2_completo_30000,1,4,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,2,0,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,2,1,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,2,2,5690
+E4-A,GA E4-A,XGBoost,E2_completo_30000,2,3,4188
+E4-A,GA E4-A,XGBoost,E2_completo_30000,2,4,871
+E4-A,GA E4-A,XGBoost,E2_completo_30000,3,0,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,3,1,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,3,2,1248
+E4-A,GA E4-A,XGBoost,E2_completo_30000,3,3,1799
+E4-A,GA E4-A,XGBoost,E2_completo_30000,3,4,20
+E4-A,GA E4-A,XGBoost,E2_completo_30000,4,0,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,4,1,0
+E4-A,GA E4-A,XGBoost,E2_completo_30000,4,2,392
+E4-A,GA E4-A,XGBoost,E2_completo_30000,4,3,328
+E4-A,GA E4-A,XGBoost,E2_completo_30000,4,4,10947
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,0,0,132
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,0,1,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,0,2,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,0,3,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,0,4,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,1,0,199
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,1,1,421
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,1,2,63
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,1,3,40
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,1,4,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,2,0,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,2,1,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,2,2,1159
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,2,3,831
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,2,4,169
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,3,0,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,3,1,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,3,2,254
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,3,3,373
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,3,4,4
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,4,0,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,4,1,0
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,4,2,80
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,4,3,61
+E4-A,GA E4-A,XGBoost,E2_reservado_6000,4,4,2214
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,0,0,757
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,0,1,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,0,2,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,0,3,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,0,4,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,1,0,469
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,1,1,3155
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,1,2,124
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,1,3,12
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,1,4,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,2,0,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,2,1,686
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,2,2,6805
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,2,3,2624
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,2,4,634
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,3,0,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,3,1,21
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,3,2,2573
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,3,3,438
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,3,4,35
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,4,0,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,4,1,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,4,2,0
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,4,3,701
+E4-A,8 originais sem regra,Regressão Logística,E2_completo_30000,4,4,10966
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,0,132
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,1,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,2,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,3,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,4,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,0,98
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,1,591
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,2,33
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,3,1
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,4,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,0,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,1,160
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,2,1360
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,3,504
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,4,135
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,0,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,1,4
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,2,528
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,3,86
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,4,13
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,0,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,1,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,2,0
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,3,138
+E4-A,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,4,2217
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,0,0,757
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,0,1,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,0,2,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,0,3,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,0,4,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,1,0,277
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,1,1,3457
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,1,2,24
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,1,3,2
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,1,4,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,2,0,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,2,1,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,2,2,9559
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,2,3,319
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,2,4,871
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,3,0,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,3,1,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,3,2,2964
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,3,3,83
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,3,4,20
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,4,0,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,4,1,0
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,4,2,637
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,4,3,83
+E4-A,8 originais sem regra,Random Forest,E2_completo_30000,4,4,10947
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,0,0,132
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,0,1,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,0,2,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,0,3,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,0,4,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,1,0,56
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,1,1,660
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,1,2,7
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,1,3,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,1,4,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,2,0,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,2,1,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,2,2,1924
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,2,3,66
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,2,4,169
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,3,0,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,3,1,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,3,2,610
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,3,3,17
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,3,4,4
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,4,0,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,4,1,0
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,4,2,123
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,4,3,18
+E4-A,8 originais sem regra,Random Forest,E2_reservado_6000,4,4,2214
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,0,0,757
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,0,1,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,0,2,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,0,3,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,0,4,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,1,0,277
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,1,1,2922
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,1,2,560
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,1,3,1
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,1,4,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,2,0,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,2,1,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,2,2,9191
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,2,3,729
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,2,4,829
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,3,0,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,3,1,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,3,2,2841
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,3,3,210
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,3,4,16
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,4,0,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,4,1,0
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,4,2,631
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,4,3,84
+E4-A,8 originais sem regra,XGBoost,E2_completo_30000,4,4,10952
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,0,0,132
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,0,1,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,0,2,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,0,3,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,0,4,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,1,0,56
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,1,1,554
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,1,2,113
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,1,3,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,1,4,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,2,0,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,2,1,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,2,2,1850
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,2,3,143
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,2,4,166
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,3,0,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,3,1,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,3,2,589
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,3,3,40
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,3,4,2
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,4,0,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,4,1,0
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,4,2,126
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,4,3,13
+E4-A,8 originais sem regra,XGBoost,E2_reservado_6000,4,4,2216
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,0,0,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,0,1,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,0,2,757
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,0,3,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,0,4,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,1,0,192
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,1,1,2775
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,1,2,781
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,1,3,12
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,1,4,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,2,0,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,2,1,3034
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,2,2,6532
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,2,3,1108
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,2,4,75
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,3,0,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,3,1,243
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,3,2,2648
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,3,3,161
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,3,4,15
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,4,0,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,4,1,13
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,4,2,6366
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,4,3,1301
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_completo_30000,4,4,3987
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,0,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,1,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,2,132
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,3,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,4,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,0,42
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,1,520
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,2,160
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,3,1
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,4,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,0,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,1,629
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,2,1299
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,3,206
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,4,25
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,0,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,1,51
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,2,541
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,3,30
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,4,9
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,0,0
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,1,3
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,2,1284
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,3,270
+E4-A,7 sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,4,798
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,0,0,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,0,1,757
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,0,2,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,0,3,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,0,4,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,1,0,806
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,1,1,2883
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,1,2,71
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,1,3,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,1,4,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,2,0,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,2,1,583
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,2,2,8190
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,2,3,1706
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,2,4,270
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,3,0,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,3,1,23
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,3,2,2907
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,3,3,130
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,3,4,7
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,4,0,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,4,1,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,4,2,10
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,4,3,715
+E4-A,7 sem SIGLA,Regressão Logística,E2_completo_30000,4,4,10942
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,0,0,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,0,1,132
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,0,2,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,0,3,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,0,4,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,1,0,147
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,1,1,554
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,1,2,22
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,1,3,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,1,4,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,2,0,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,2,1,131
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,2,2,1636
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,2,3,331
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,2,4,61
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,3,0,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,3,1,3
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,3,2,594
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,3,3,33
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,3,4,1
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,4,0,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,4,1,0
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,4,2,2
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,4,3,140
+E4-A,7 sem SIGLA,Regressão Logística,E2_reservado_6000,4,4,2213
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,0,0,132
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,0,1,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,0,2,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,0,3,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,0,4,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,1,0,63
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,1,1,660
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,1,2,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,1,3,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,1,4,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,2,0,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,2,1,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,2,2,1335
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,2,3,697
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,2,4,127
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,3,0,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,3,1,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,3,2,188
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,3,3,417
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,3,4,26
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,4,0,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,4,1,0
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,4,2,18
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,4,3,46
+E4-B,GA E4-B,Regressão Logística,E2_reservado_6000,4,4,2291
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,0,0,132
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,0,1,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,0,2,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,0,3,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,0,4,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,1,0,64
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,1,1,659
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,1,2,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,1,3,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,1,4,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,2,0,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,2,1,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,2,2,1947
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,2,3,120
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,2,4,92
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,3,0,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,3,1,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,3,2,442
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,3,3,168
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,3,4,21
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,4,0,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,4,1,0
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,4,2,54
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,4,3,46
+E4-B,GA E4-B,Random Forest,E2_reservado_6000,4,4,2255
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,0,0,132
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,0,1,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,0,2,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,0,3,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,0,4,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,1,0,42
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,1,1,681
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,1,2,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,1,3,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,1,4,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,2,0,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,2,1,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,2,2,1913
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,2,3,179
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,2,4,67
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,3,0,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,3,1,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,3,2,306
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,3,3,308
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,3,4,17
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,4,0,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,4,1,0
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,4,2,23
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,4,3,31
+E4-B,GA E4-B,XGBoost,E2_reservado_6000,4,4,2301
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,0,132
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,1,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,2,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,3,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,0,4,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,0,65
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,1,658
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,2,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,3,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,1,4,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,0,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,1,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,2,1341
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,3,671
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,2,4,147
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,0,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,1,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,2,175
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,3,436
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,3,4,20
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,0,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,1,0
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,2,15
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,3,111
+E4-B,8 originais sem regra,Regressão Logística,E2_reservado_6000,4,4,2229
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,0,0,132
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,0,1,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,0,2,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,0,3,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,0,4,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,1,0,59
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,1,1,664
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,1,2,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,1,3,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,1,4,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,2,0,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,2,1,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,2,2,2050
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,2,3,49
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,2,4,60
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,3,0,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,3,1,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,3,2,473
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,3,3,156
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,3,4,2
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,4,0,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,4,1,0
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,4,2,56
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,4,3,41
+E4-B,8 originais sem regra,Random Forest,E2_reservado_6000,4,4,2258
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,0,0,132
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,0,1,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,0,2,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,0,3,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,0,4,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,1,0,59
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,1,1,664
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,1,2,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,1,3,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,1,4,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,2,0,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,2,1,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,2,2,1928
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,2,3,169
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,2,4,62
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,3,0,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,3,1,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,3,2,237
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,3,3,391
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,3,4,3
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,4,0,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,4,1,0
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,4,2,21
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,4,3,25
+E4-B,8 originais sem regra,XGBoost,E2_reservado_6000,4,4,2309
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,0,0,132
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,0,1,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,0,2,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,0,3,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,0,4,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,1,0,62
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,1,1,661
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,1,2,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,1,3,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,1,4,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,2,0,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,2,1,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,2,2,1350
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,2,3,696
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,2,4,113
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,3,0,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,3,1,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,3,2,192
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,3,3,420
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,3,4,19
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,4,0,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,4,1,0
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,4,2,16
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,4,3,100
+E4-B,12 enriquecidos sem regra,Regressão Logística,E2_reservado_6000,4,4,2239
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,0,0,132
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,0,1,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,0,2,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,0,3,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,0,4,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,1,0,59
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,1,1,664
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,1,2,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,1,3,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,1,4,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,2,0,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,2,1,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,2,2,2056
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,2,3,72
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,2,4,31
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,3,0,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,3,1,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,3,2,423
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,3,3,207
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,3,4,1
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,4,0,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,4,1,0
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,4,2,44
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,4,3,18
+E4-B,12 enriquecidos sem regra,Random Forest,E2_reservado_6000,4,4,2293
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,0,0,132
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,0,1,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,0,2,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,0,3,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,0,4,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,1,0,37
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,1,1,686
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,1,2,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,1,3,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,1,4,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,2,0,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,2,1,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,2,2,1987
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,2,3,141
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,2,4,31
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,3,0,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,3,1,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,3,2,218
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,3,3,410
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,3,4,3
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,4,0,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,4,1,0
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,4,2,14
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,4,3,13
+E4-B,12 enriquecidos sem regra,XGBoost,E2_reservado_6000,4,4,2328
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,0,33
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,1,27
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,2,72
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,3,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,0,4,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,0,54
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,1,619
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,2,38
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,3,12
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,1,4,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,0,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,1,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,2,1435
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,3,624
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,2,4,100
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,0,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,1,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,2,234
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,3,377
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,3,4,20
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,0,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,1,0
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,2,100
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,3,89
+E4-B,11 enriquecidos sem BIBLIOTECA,Regressão Logística,E2_reservado_6000,4,4,2166

@@ -1,0 +1,7 @@
+,MAE,MAE,QWK,QWK,F1_macro,F1_macro
+,mean,std,mean,std,mean,std
+METODO_SELECAO,,,,,,
+GA multiobjetivo,0.0,0.0,1.0,0.0,1.0,0.0
+Importância Random Forest,0.0,0.0,1.0,0.0,1.0,0.0
+L1,0.0,0.0,1.0,0.0,1.0,0.0
+Sem seleção,0.0,0.0,1.0,0.0,1.0,0.0
