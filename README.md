@@ -3,7 +3,7 @@
 **Classificação ordinal do grau de exigência da análise de rotinas batch legadas**  
 Danielle Silveira · MECAI/ICMC-USP
 
-Este repositório reúne os resultados agregados dos experimentos E1 a E4, os notebooks que sustentam a análise e os registros da busca de apoio à consulta com especialistas. A demonstração do método utiliza uma base sintética de 2.500 registros. As bases institucionais por rotina são de acesso restrito.
+Este repositório reúne os resultados agregados dos experimentos E1 a E4, os notebooks que sustentam a análise e os registros da revisão da literatura e da busca de apoio à consulta com especialistas. A demonstração do método utiliza uma base sintética de 2.500 registros. As bases institucionais por rotina são de acesso restrito.
 
 ## Conteúdo
 
@@ -11,7 +11,7 @@ Este repositório reúne os resultados agregados dos experimentos E1 a E4, os no
 |---|---|
 | [Resultados](resultados/) | Métricas, matrizes de confusão, análise de sensibilidade e fronteiras de Pareto. O E1 inclui a enumeração dos 4.095 subconjuntos. |
 | [Código](codigo/) | Notebooks de preparação e análise de E1 a E4, script de conferência do E4 e [mapa de execução](codigo/EXECUCAO.md). |
-| [Literatura](literatura/) | Planilha da busca no IEEE Xplore que fundamentou a consulta com especialistas. |
+| [Literatura](literatura/) | [Planilha PRISMA da revisão principal do Capítulo 3](literatura/revisao_principal/PRISMA_Revisao_Principal.xlsx) e planilha da busca de apoio à consulta com especialistas. |
 | [Consulta com especialistas](consulta_especialistas/) | Distâncias por classe de referência e tempos por grau atribuído. |
 | [Demonstração do E1](demonstracao_e1/) | Base sintética, gerador e notebook demonstrativo. |
 
