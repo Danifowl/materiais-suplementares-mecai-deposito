@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.xlsx
+*.csv
+!resultados/referencia.csv
+!resultados/pares.csv
+!resultados/alfa.csv
+!resultados/coincidencias.csv
+!resultados/sensibilidade.csv
+saida*/
