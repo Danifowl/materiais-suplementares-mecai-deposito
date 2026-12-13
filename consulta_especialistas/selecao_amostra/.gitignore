@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+saida*/
+*.xlsx
+*.csv
+!referencia/comparacao_k_c2.csv
