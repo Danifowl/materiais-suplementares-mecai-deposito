@@ -14,3 +14,4 @@
 | `e4/ga_*.csv` | Abas de `E4_GA_Resultados.xlsx`. | Fronteiras A/B, desempenho dos subconjuntos e erros. |
 | `e4/limiares_frank_hall_agregados.csv` | Agregação de `Sheet1` de `E4_B_XGBoost_decisoes_binarias.xlsx`, exportada pela célula 10 de `E4_GA_bin.ipynb`. Contagens conferidas nas duas versões da planilha. | Discussão de E4-B, Capítulos 5 e 6. |
 | `../consulta_especialistas/` | Tabelas `tab:consulta-distancias` e `tab:consulta-tempos-grau` do Capítulo 5, ZIP (14). | Resultados agregados da consulta. |
+| `e1/comparacao_modelos_finais.csv` | Avaliação final registrada na célula 29 do [notebook V18](../codigo/e1/Mainframe_modernization_artigo_com_fronteira_exata_V18.ipynb). Antes do ajuste do XGBoost, foram calculados pesos balanceados por observação para cada limiar ordinal. | Teste reservado do E1, com 5.395 registros. |
