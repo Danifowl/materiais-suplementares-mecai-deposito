@@ -3,33 +3,35 @@
 **Classificação ordinal do grau de exigência da análise de rotinas batch legadas**  
 Danielle Silveira · MECAI/ICMC-USP
 
-Este repositório reúne os resultados agregados dos experimentos E1 a E4, os notebooks que sustentam a análise e os registros da revisão da literatura e da busca de apoio à consulta com especialistas. A demonstração do método utiliza uma base sintética de 2.500 registros. As bases institucionais por rotina são de acesso restrito.
+Este repositório reúne os códigos e os resultados dos experimentos E1 a E4, os registros da revisão da literatura e os materiais da consulta aos especialistas.
 
-## Conteúdo
+Para conferir os números da dissertação, use as tabelas de resultados e os scripts de verificação. Para executar o método sem acesso às bases institucionais, use os exemplos com dados sintéticos. As bases por rotina e os formulários individuais são de acesso restrito.
 
-| Pasta | Arquivos |
+## Onde encontrar os materiais
+
+| Material | Conteúdo |
 |---|---|
-| [Resultados](resultados/) | Métricas, matrizes de confusão, análise de sensibilidade e fronteiras de Pareto. O E1 inclui a enumeração dos 4.095 subconjuntos. |
-| [Código](codigo/) | Notebooks de preparação e análise de E1 a E4, script de conferência do E4 e [mapa de execução](codigo/EXECUCAO.md). |
-| [Literatura](literatura/) | [Planilha PRISMA da revisão principal do Capítulo 3](literatura/revisao_principal/PRISMA_Revisao_Principal.xlsx) e planilha da busca de apoio à consulta com especialistas. |
-| [Consulta com especialistas](consulta_especialistas/) | [Agrupamento e seleção das rotinas](consulta_especialistas/selecao_amostra/), [métricas de concordância e análises de sensibilidade](consulta_especialistas/metricas_concordancia/), [auditoria da consolidação dos registros do E2](consulta_especialistas/auditoria_consolidacao/), distâncias por classe de referência e tempos por grau atribuído. |
-| [Demonstração do E1](demonstracao_e1/) | Base sintética, gerador e notebook demonstrativo. |
+| [Resultados dos experimentos](resultados/) | Métricas, matrizes de confusão, análises de sensibilidade e fronteiras de Pareto. O [guia das tabelas](resultados/PROVENIENCIA.md) identifica a origem de cada conjunto de resultados. |
+| [Código dos experimentos](codigo/) | O [guia de execução](codigo/EXECUCAO.md) relaciona os notebooks às bases, aos conjuntos de treinamento e aos testes usados em cada experimento. |
+| [Demonstração do E1](demonstracao_e1/) | Notebook de classificação ordinal e seleção de atributos, base sintética com 2.500 registros e código que gera essa base. |
+| [Revisão da literatura](literatura/) | [Planilha PRISMA do Capítulo 3](literatura/revisao_principal/PRISMA_Revisao_Principal.xlsx) e [busca no IEEE Xplore sobre a participação de profissionais](literatura/consulta_especialistas/Busca_Mainframe_IEEE_Xplore.xlsx). |
+| [Consulta aos especialistas](consulta_especialistas/) | [Seleção das rotinas](consulta_especialistas/selecao_amostra/), [concordância e análises de sensibilidade](consulta_especialistas/metricas_concordancia/), [auditoria da consolidação do E2](consulta_especialistas/auditoria_consolidacao/), [distâncias por classe](consulta_especialistas/distancias_por_classe.csv) e [tempos por grau](consulta_especialistas/tempos_por_grau.csv). |
 
-Os CSVs usam codificação UTF-8 e vírgula como separador. A [proveniência dos resultados](resultados/PROVENIENCIA.md) relaciona os arquivos às avaliações descritas na dissertação.
+Os arquivos CSV usam codificação UTF-8 e vírgula como separador.
 
-## Conferir os resultados agregados do E4
+## Como conferir os resultados do E4
 
-Execute o comando na raiz do repositório com Python 3.
+Na pasta principal do repositório, execute o comando com Python 3.
 
 ```bash
 python codigo/conferir_e4.py
 ```
 
-O script recalcula MAE, QWK, F1-macro, distâncias ordinais e taxas de erro por classe a partir das matrizes de confusão.
+A partir das matrizes de confusão, o script recalcula o erro absoluto médio (MAE), o kappa ponderado quadrático (QWK), o F1 macro, as distâncias entre classes e a taxa de erro por classe.
 
-## Executar a demonstração do E1
+## Como executar a demonstração do E1
 
-Use um ambiente com Python 3.13.
+Em um ambiente com Python 3.13, execute os comandos a partir da pasta principal do repositório.
 
 ```bash
 cd demonstracao_e1
@@ -38,4 +40,10 @@ cd notebooks
 python -m jupyterlab mainframe_feature_selection.ipynb
 ```
 
-Execute todas as células em ordem. O notebook usa o CSV incluído e gera métricas para a demonstração. Para regenerar a mesma base, execute `python src/generate_synthetic_data.py --rows 2500 --seed 42` na pasta `demonstracao_e1/`.
+Execute as células na ordem em que aparecem. O notebook já inclui um modo rápido e lê a [base sintética](demonstracao_e1/data/synthetic_mainframe_jobs.csv) distribuída com o projeto. As métricas dessa execução descrevem os dados sintéticos. Os [resultados do E1](resultados/e1/) foram obtidos com os dados da instituição.
+
+Para reproduzir a base sintética, execute o comando abaixo na pasta `demonstracao_e1/`. A semente 42 permite gerar os mesmos 2.500 registros.
+
+```bash
+python src/generate_synthetic_data.py --rows 2500 --seed 42
+```

@@ -1,17 +1,27 @@
-# Registros da literatura
+# Revisão da literatura
 
-## Revisão principal da dissertação
+## Obras citadas no Capítulo 3
 
-A [planilha PRISMA da revisão principal](revisao_principal/PRISMA_Revisao_Principal.xlsx) documenta a revisão do Capítulo 3 e do Apêndice B. Comece pela aba `PRISMA`, que apresenta o resumo das buscas e descreve as abas para consulta. A aba `REFERENCIAS_CAP3` lista as 17 referências citadas no capítulo, a função de cada uma e a origem identificada. A planilha preserva os registros bibliográficos e as decisões históricas da triagem. Os fichamentos e a matriz de síntese apresentam cinco trabalhos citados no capítulo. `BUSCAS_EXECUTADAS` documenta as cinco buscas de 6 de julho de 2026, e `DECISOES_TRIAGEM` reúne as decisões individuais disponíveis com os motivos de exclusão.
+A aba `REFERENCIAS_CAP3` da [planilha PRISMA](revisao_principal/PRISMA_Revisao_Principal.xlsx) identifica as 17 obras citadas no capítulo, a origem de cada uma e sua contribuição para a pesquisa. A chave BibTeX também aparece na coluna O da aba `TRIAGEM`, o que permite localizar o registro de cada obra.
 
-As linhas 148 a 155 da aba `TRIAGEM` registram oito referências citadas no Capítulo 3 acrescentadas à triagem. Sete foram identificadas manualmente a partir da bibliografia da dissertação. O artigo de Bowlds et al. foi recuperado na busca B3 da Scopus. As contagens históricas de busca e as decisões originais de triagem são apresentadas separadamente.
+| Aba | O que consultar |
+|---|---|
+| `PRISMA` | Resumo das buscas e organização da planilha. |
+| `BUSCAS_EXECUTADAS` | Cinco buscas realizadas em 6 de julho de 2026. |
+| `TRIAGEM` | Registros bibliográficos e identificação dos trabalhos citados. |
+| `DECISOES_TRIAGEM` | Decisões registradas durante a seleção e motivos de exclusão. |
+| `LEITURA_PROFUNDA` e `MATRIZ_SINTESE` | Fichamentos e comparação de cinco trabalhos citados no capítulo. |
 
-Na aba `TRIAGEM`, a coluna O identifica as obras citadas no Capítulo 3 pela chave BibTeX. Para as 11 referências citadas sem decisão histórica registrada, a coluna de decisão indica “Incluído no Capítulo 3”, conforme o texto da dissertação. Nas oito referências citadas sem prioridade histórica, o marcador “consulta” identifica o critério adotado para a versão final. Alta indica fundamentação metodológica. Média indica contextualização ou comparação de estudos.
+### Por que as contagens diferem?
 
-A aba `TRIAGEM` preserva 137 registros sem citação no Capítulo 3. A leitura consta como não iniciada no registro histórico de todos eles, e 25 ficaram sem tema atribuído na triagem. A coluna O permite identificar as 17 obras efetivamente citadas pela chave BibTeX.
+As buscas registraram 149 resultados e a importação reuniu 150 registros. A diferença de um registro aparece na busca B4 do IEEE Xplore, com 14 resultados declarados e 15 importados.
 
-O resumo das buscas indica 149 itens recuperados e 150 importados. A diferença aparece na busca B4 do IEEE Xplore, com 14 recuperados e 15 importados. A aba `PRISMA` registra essa divergência. O total de obras citadas na revisão do Capítulo 3 é 17. As 18 inclusões da aba `DECISOES_TRIAGEM` pertencem ao recorte histórico das decisões de triagem.
+As 18 inclusões de `DECISOES_TRIAGEM` correspondem às decisões registradas durante a revisão. A lista de 17 obras reflete as citações da versão final do capítulo. Nas linhas 148 a 155 de `TRIAGEM`, foram incluídas oito obras para completar o registro dessas citações. Sete foram identificadas manualmente na bibliografia da dissertação e o artigo de Bowlds et al. foi localizado na busca B3 da Scopus.
 
-## Busca de apoio à consulta com especialistas
+Quando faltava uma decisão anterior, a planilha registrou “Incluído no Capítulo 3” para as 11 obras citadas nessa condição. O marcador “consulta” identifica as oito obras cuja prioridade foi atribuída ao conferir a versão final. A prioridade alta indica fundamentação metodológica e a média, contextualização ou comparação de estudos.
 
-A [planilha da busca no IEEE Xplore](consulta_especialistas/Busca_Mainframe_IEEE_Xplore.xlsx) documenta a busca de 23 de novembro de 2026 para a consulta exploratória descrita no Capítulo 4 e no Apêndice B. Ela reúne as três estratégias de busca, os 58 registros triados, as decisões de inclusão e exclusão e os quatro estudos incluídos.
+A planilha também conserva 137 registros sem citação no capítulo. Na triagem original, a leitura constava como não iniciada nesses registros e 25 deles estavam sem tema atribuído.
+
+## Busca de apoio à consulta aos especialistas
+
+A [planilha do IEEE Xplore](consulta_especialistas/Busca_Mainframe_IEEE_Xplore.xlsx) documenta as três buscas de 23 de novembro de 2026 sobre a participação de profissionais em estudos de sistemas legados. Dos 58 registros triados, quatro estudos foram incluídos. O Capítulo 4 e o Apêndice B descrevem essa etapa.

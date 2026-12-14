@@ -1,37 +1,54 @@
-# Notebooks dos experimentos
+# Como consultar os experimentos E1 a E4
 
-A execução dos notebooks de E1 a E4 requer as bases institucionais autorizadas. A demonstração sintética do E1 tem instruções no [README](../README.md). [ORIGENS.csv](ORIGENS.csv) registra os hashes e os ajustes de cada cópia.
+Os notebooks desta pasta usam bases institucionais de acesso restrito. Para executar o método com dados públicos, siga as [instruções da demonstração do E1](../README.md#como-executar-a-demonstração-do-e1). Para conferir os números publicados, consulte a [origem das tabelas](../resultados/PROVENIENCIA.md).
 
-| Etapa | Notebooks | Entradas |
+## Notebooks por experimento
+
+### E1 • Seleção de atributos
+
+O E1 usa a extração de outubro de 2025 e preserva os registros das relações entre jobs e procedimentos.
+
+- [Comparação dos métodos de seleção](e1/Mainframe_modernization_artigo_com_baselines.ipynb)
+- [Busca genética e enumeração dos 4.095 subconjuntos](e1/Mainframe_modernization_artigo_com_fronteira_exata_V18.ipynb), com a enumeração na célula 21
+- [Sensibilidade dos classificadores](e1/E1_Auditoria_Completa_Executar_Localmente%282%29.ipynb)
+- [Convergência e comparação dos seletores](e1/E1_Auditoria_Completa_v1_1_Corrigida%282%29.ipynb)
+
+A auditoria do E1 registrou Python 3.13.9, NumPy 2.3.5, pandas 2.3.3, scikit-learn 1.7.2 e XGBoost 3.1.3.
+
+### E2 • Ampliação para 30 aplicações
+
+A [preparação do E2](e2/E2_Validacao_Final_Base_Consolidada.ipynb) usa as extrações do E1 e do E2. Quando uma rotina aparece em várias linhas do E2, a consolidação mantém a de maior classe. Em caso de empate, prevalece a primeira linha na ordem da extração.
+
+A base consolidada e a divisão entre treino e teste alimentam a [avaliação dos 12 atributos](e2/E2_Classificadores_12_Atributos_E1%282%29.ipynb) e a [avaliação do trio do E1 e da nova seleção genética](e2/E2_GA_Multiobjetivo_Protocolo_E1%282%29.ipynb).
+
+### E3 • Dependências de arquivos
+
+A [preparação e auditoria dos atributos](e3/E3_Preparacao_Auditoria_18_Atributos_Revisado%282%29.ipynb) preserva as rotinas, as classes e a partição do E2. Quatro atributos descrevem as relações de leitura de arquivos. A [comparação dos classificadores](e3/E3_Classificadores_Comparacao_E2_12_vs_E3_16%282%29.ipynb) usa 12 e 16 atributos. A [busca genética](e3/E3_GA_Multiobjetivo_16_Atributos%281%29.ipynb) considera os 16 candidatos.
+
+### E4 • Retirada dos preditores diretos
+
+O E4 preserva as classes originais e retira dos preditores os quatro atributos usados diretamente na rotulagem. A análise usa o E1 integral, o E2 consolidado, a partição do E2 e a base enriquecida do E3.
+
+- [Classificadores dos cenários A e B](e4/E4_A_B_Sem_Atributos_da_Regra_Classificadores%281%29.ipynb)
+- [Seleção de atributos em cada cenário](e4/E4_GA%281%29.ipynb)
+- [Decisões do XGBoost nos limiares do E4-B](e4/E4_GA_bin.ipynb). As células 10 e 11 permitem examinar os conjuntos de 8, 12 e 6 atributos. O repositório contém as [contagens agregadas](../resultados/e4/limiares_frank_hall_agregados.csv). As decisões individuais são de uso institucional.
+
+## Treinamento e teste
+
+| Experimento | Treinamento | Teste |
 |---|---|---|
-| E1 — Classificação, seleção, fronteira exata e sensibilidade | `Mainframe_modernization_artigo_com_baselines.ipynb`, `Mainframe_modernization_artigo_com_fronteira_exata_V18.ipynb` e os dois notebooks de auditoria em `e1/`. | Base E1. |
-| E2 — Consolidação e avaliação com 12 atributos | `E2_Validacao_Final_Base_Consolidada.ipynb`, `E2_Classificadores_12_Atributos_E1(2).ipynb` e `E2_GA_Multiobjetivo_Protocolo_E1(2).ipynb`. | Extratos E1 e E2 para preparação. Base consolidada e partição E2 para modelagem. |
-| E3 — Enriquecimento e comparação de 12 e 16 atributos | `E3_Preparacao_Auditoria_18_Atributos_Revisado(2).ipynb`, `E3_Classificadores_Comparacao_E2_12_vs_E3_16(2).ipynb` e `E3_GA_Multiobjetivo_16_Atributos(1).ipynb`. | Base e partição do E2, com atributos de relações e consumo de arquivos. |
-| E4 — Avaliação após a retirada dos quatro atributos diretamente usados na rotulagem | `E4_A_B_Sem_Atributos_da_Regra_Classificadores(1).ipynb`, `E4_GA(1).ipynb` e `E4_GA_bin.ipynb`. | E1 integral, E2 consolidado, partição E2 e base E3 com 16 atributos. |
+| E1 | 21.663 registros | 5.395 registros |
+| E2 | 24.000 rotinas | 6.000 rotinas |
+| E3 | Treino do E2 | Teste do E2 |
+| E4-A | 27.058 registros do E1 | 30.000 rotinas do E2 e, para comparação com o E4-B, as 6.000 do teste do E2 |
+| E4-B | Treino do E2 | Teste do E2 |
 
-No V18, a célula 21 avalia os 4.095 subconjuntos do E1. Em `E4_GA_bin.ipynb`, as células 10 e 11 registram as decisões nos limiares ordinais para 8, 12 e 6 atributos. A exportação individual dessas decisões é de uso institucional.
+No E1 e no E2, a divisão entre treino e teste agrupou os registros por `JOB_NAME`, com semente 42. A validação cruzada de cada cenário usou três partições do treinamento, também agrupadas por `JOB_NAME`.
 
-A auditoria do E1 registra Python 3.13.9, NumPy 2.3.5, pandas 2.3.3, scikit-learn 1.7.2 e XGBoost 3.1.3.
+Na classificação ordinal de Frank e Hall, quatro classificadores estimam se a classe ultrapassa cada limiar (`Y > 0`, `Y > 1`, `Y > 2` e `Y > 3`). A soma das quatro decisões binárias determina a classe prevista.
 
-## Protocolo experimental
+O algoritmo genético minimiza o erro absoluto médio da regressão logística ordinal em validação cruzada e o número de atributos. A seleção preserva soluções não dominadas segundo o critério de Pareto. As buscas principais usaram 60 indivíduos, 50 gerações e dez repetições, com sementes de 42 a 51.
 
-A classificação ordinal foi implementada com quatro classificadores
-binários, um para cada limiar (`Y > 0`, `Y > 1`, `Y > 2` e `Y > 3`).
-A classe prevista foi obtida pela soma das quatro decisões binárias.
+## Identificação dos arquivos
 
-A seleção de atributos empregou um algoritmo genético multiobjetivo
-com elitismo por dominância de Pareto. Os objetivos foram o MAE em
-validação cruzada da regressão logística ordinal e o número de atributos.
-Nas buscas principais, foram usados 60 indivíduos e 50 gerações, com
-dez repetições e sementes de 42 a 51.
-
-| Experimento | Treinamento e teste |
-|---|---|
-| E1 | 21.663 registros para treino e 5.395 para teste. Divisão agrupada por `JOB_NAME`, com semente 42. |
-| E2 | 24.000 rotinas para treino e 6.000 para teste. Divisão agrupada por `JOB_NAME`, com semente 42. |
-| E3 | Mesmas rotinas e partições do E2. |
-| E4-A | Treino nos 27.058 registros do E1. Avaliação nas 30.000 rotinas do E2 e, para comparação com E4-B, no teste comum de 6.000 rotinas. |
-| E4-B | Mesmas partições de treino e teste do E2. |
-
-A validação cruzada agrupou as observações por `JOB_NAME` em três
-partições, dentro do conjunto de treino de cada cenário.
+O [registro de origem](ORIGENS.csv) informa o tratamento de cada notebook e os códigos SHA-256 do arquivo original e da cópia publicada. Para conferir um arquivo baixado do repositório, compare seu SHA-256 com a coluna `sha256_copia`.
