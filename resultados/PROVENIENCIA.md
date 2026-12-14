@@ -13,5 +13,8 @@
 | `e4/classificadores_*.csv` | Abas de `E4_A_B_Classificadores_Resultados.xlsx`. | Classificadores completos, sensibilidades e matrizes. |
 | `e4/ga_*.csv` | Abas de `E4_GA_Resultados.xlsx`. | Fronteiras A/B, desempenho dos subconjuntos e erros. |
 | `e4/limiares_frank_hall_agregados.csv` | Agregação de `Sheet1` de `E4_B_XGBoost_decisoes_binarias.xlsx`, exportada pela célula 10 de `E4_GA_bin.ipynb`. Contagens conferidas nas duas versões da planilha. | Discussão de E4-B, Capítulos 5 e 6. |
-| `../consulta_especialistas/` | Tabelas `tab:consulta-distancias` e `tab:consulta-tempos-grau` do Capítulo 5, ZIP (14). | Resultados agregados da consulta. |
+| `../consulta_especialistas/distancias_por_classe.csv` e `tempos_por_grau.csv` | Tabelas `tab:consulta-distancias` e `tab:consulta-tempos-grau` do Capítulo 5, ZIP (14). | Contagens por classe e tempos por grau. |
+| [Seleção da amostra](../consulta_especialistas/selecao_amostra/) | A tabela histórica de comparação de k usa a representação enriquecida do E3. A demonstração utiliza dados fictícios. | Capítulo 4 e Apêndice C.2. |
+| [Concordância](../consulta_especialistas/metricas_concordancia/) | Contagens e matrizes de coincidências agregadas das avaliações disponíveis. O verificador recalcula os indicadores e a sensibilidade. | Capítulo 5 e Apêndice C.2. |
+| [Auditoria da consolidação](../consulta_especialistas/auditoria_consolidacao/) | Totais dos registros originais do E2. O exemplo sintético verifica a lógica da contagem. | Capítulo 6 e Apêndice C.3. |
 | `e1/comparacao_modelos_finais.csv` | Avaliação final registrada na célula 29 do [notebook V18](../codigo/e1/Mainframe_modernization_artigo_com_fronteira_exata_V18.ipynb). Antes do ajuste do XGBoost, foram calculados pesos balanceados por observação para cada limiar ordinal. | Teste reservado do E1, com 5.395 registros. |

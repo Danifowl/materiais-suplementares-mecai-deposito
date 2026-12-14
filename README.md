@@ -12,7 +12,7 @@ Este repositório reúne os resultados agregados dos experimentos E1 a E4, os no
 | [Resultados](resultados/) | Métricas, matrizes de confusão, análise de sensibilidade e fronteiras de Pareto. O E1 inclui a enumeração dos 4.095 subconjuntos. |
 | [Código](codigo/) | Notebooks de preparação e análise de E1 a E4, script de conferência do E4 e [mapa de execução](codigo/EXECUCAO.md). |
 | [Literatura](literatura/) | [Planilha PRISMA da revisão principal do Capítulo 3](literatura/revisao_principal/PRISMA_Revisao_Principal.xlsx) e planilha da busca de apoio à consulta com especialistas. |
-| [Consulta com especialistas](consulta_especialistas/) | Distâncias por classe de referência e tempos por grau atribuído. |
+| [Consulta com especialistas](consulta_especialistas/) | [Agrupamento e seleção das rotinas](consulta_especialistas/selecao_amostra/), [métricas de concordância e análises de sensibilidade](consulta_especialistas/metricas_concordancia/), [auditoria da consolidação dos registros do E2](consulta_especialistas/auditoria_consolidacao/), distâncias por classe de referência e tempos por grau atribuído. |
 | [Demonstração do E1](demonstracao_e1/) | Base sintética, gerador e notebook demonstrativo. |
 
 Os CSVs usam codificação UTF-8 e vírgula como separador. A [proveniência dos resultados](resultados/PROVENIENCIA.md) relaciona os arquivos às avaliações descritas na dissertação.
