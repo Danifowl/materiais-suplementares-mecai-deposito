@@ -2,6 +2,28 @@
 
 Os notebooks desta pasta usam bases institucionais de acesso restrito. Para executar o método com dados públicos, siga as [instruções da demonstração do E1](../README.md#como-executar-a-demonstração-do-e1). Para conferir os números publicados, consulte a [origem das tabelas](../resultados/PROVENIENCIA.md).
 
+## Diretórios de trabalho dos notebooks institucionais
+
+Para executar os notebooks com acesso autorizado às bases, use uma pasta de trabalho fora do repositório público. Os caminhos relativos partem do diretório de execução do Jupyter, que pode ser conferido com `Path.cwd()` após importar `Path` de `pathlib`. O nome da pasta principal é livre. A referência a `sortinghat` em alguns notebooks corresponde ao nome usado no ambiente de trabalho original.
+
+Na organização abaixo, as quatro pastas ficam no mesmo nível. Preserve a grafia de `DAdos_E2` em sistemas que distinguem maiúsculas de minúsculas.
+
+| Etapa | Diretório de execução | Entradas e ordem de execução |
+|---|---|---|
+| E1 | `DadosE1/` | Coloque `dataframe_mascarado.xlsx` neste diretório. Os dois notebooks de auditoria gravam `E1_AUDITORIA_RESULTADOS.zip`. Para preservar os dois resultados, renomeie ou mova o primeiro ZIP antes de executar a segunda auditoria. |
+| E2 | `DAdos_E2/` | A preparação lê `dataframe_mascarado.xlsx` e `Relatorio_cross_sigla_mascarado_v2.xlsx` no diretório atual. Execute primeiro a validação da base consolidada. Os notebooks de classificação e seleção usam os arquivos gerados em `E2_validacao/`. |
+| E3 | `DadosE3/` | Execute a preparação antes da comparação e da seleção. Ela lê a base e a partição do E2. Para a conferência com a extração original, o notebook procura `Relatorio_cross_sigla_mascarado_v2.xlsx` no diretório atual. A base enriquecida fica em `E3_validacao/`. |
+| E4 | `DadosE4/` | Os notebooks leem a extração do E1 em `DadosE1/` e os arquivos preparados no E2 e no E3. O notebook de decisões binárias grava resultados individuais em `E4_resultados_GA/`. |
+
+Antes de iniciar o E4, confira estes arquivos a partir da pasta principal.
+
+- `DadosE1/dataframe_mascarado.xlsx`
+- `DAdos_E2/E2_validacao/E2_consolidado_30000.csv`
+- `DAdos_E2/E2_validacao/particao_treino_teste.csv`
+- `DadosE3/E3_validacao/E3_base_30000_atributos_variaveis.xlsx`
+
+As bases por rotina, as partições com identificadores e as previsões individuais permanecem no ambiente de acesso restrito. Para executar o exemplo público, siga o roteiro da [demonstração com dados sintéticos](../README.md#como-executar-a-demonstração-do-e1).
+
 ## Notebooks por experimento
 
 ### E1 • Seleção de atributos

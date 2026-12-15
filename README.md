@@ -27,7 +27,7 @@ Na pasta principal do repositório, execute o comando com Python 3.
 python codigo/conferir_e4.py
 ```
 
-A partir das matrizes de confusão, o script recalcula o erro absoluto médio (MAE), o kappa ponderado quadrático (QWK), o F1 macro, as distâncias entre classes e a taxa de erro por classe.
+O script confere cinco configurações do XGBoost nas mesmas 6.000 rotinas do teste reservado do E2. No E4-A, são os conjuntos de oito e quatro atributos. No E4-B, são os de oito, doze e seis. A conferência usa as matrizes de confusão publicadas e dispensa o treinamento dos modelos. O script recalcula o erro absoluto médio (MAE), o kappa ponderado quadrático (QWK), o F1 macro, as distâncias entre classes e a taxa de erro por classe.
 
 ## Como executar a demonstração do E1
 
